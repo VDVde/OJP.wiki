@@ -1,2 +1,36 @@
-Some examples:
-
+```<?xml version="1.0" ?>
+<ns1:OJP version="1.0" xmlns:ns1="http://www.siri.org.uk/siri" xmlns:ns2="http://www.vdv.de/ojp">
+ <ns1:OJPRequest>
+  <ns1:ServiceRequest>
+   <ns2:OJPTripRequest>
+    <ns1:RequestTimestamp>2018-05-04T09:03:31.304</ns1:RequestTimestamp>
+    <ns2:Origin>
+     <ns2:PlaceRef>
+      <ns2:GeoPosition>
+       <ns1:Longitude>4.375345</ns1:Longitude>
+       <ns1:Latitude>52.01041</ns1:Latitude>
+      </ns2:GeoPosition>
+      <ns2:LocationName>
+       <ns2:Text>From</ns2:Text>
+      </ns2:LocationName>
+     </ns2:PlaceRef>
+    </ns2:Origin>
+    <ns2:Destination>
+     <ns2:PlaceRef>
+      <ns2:StopPlaceRef>55119</ns2:StopPlaceRef>
+      <ns2:LocationName>
+       <ns2:Text>To</ns2:Text>
+      </ns2:LocationName>
+     </ns2:PlaceRef>
+    </ns2:Destination>
+    <ns2:Params>
+     <ns2:PtModeFilter>
+      <ns2:Exclude>false</ns2:Exclude>
+      <ns2:PtMode>rail</ns2:PtMode>
+     </ns2:PtModeFilter>
+    </ns2:Params>
+   </ns2:OJPTripRequest>
+  </ns1:ServiceRequest>
+ </ns1:OJPRequest>
+</ns1:OJP>
+```
