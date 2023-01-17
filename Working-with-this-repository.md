@@ -41,6 +41,7 @@ Steps to take
 1. Check if the specification needs to be updated as well
 1. Check if that elements are reused.
 1. Check if the elements are modeled as they should.
+1. Check generated HTML with https://htmlpreview.github.io/
 
 * Changing can be done by using the blue + - sign on given lines (multiple lines can be selected.
 * Use the +/- to directly alter the lines in a way that can then be committed (makes it easier)
