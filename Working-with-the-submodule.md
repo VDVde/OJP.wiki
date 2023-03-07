@@ -2,8 +2,10 @@ I worked with git for Desktop and it created a big mess, when using the new subm
 
 To get a local copy, I had to:
 * reclone the repository with "git for Desktop"
+* You need a local git installed as well: https://gitforwindows.org/
 * Don't change branch it git for Desktop!!!
 * in git do: `git checkout upsteam_siri_v1.1` (or the branch that you need)
+* remove the siri subdirectory
 * `git init`
 * `git ls-files --stage siri`
 * `git rm --cached siri`
