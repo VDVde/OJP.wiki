@@ -1,7 +1,7 @@
 
 # Technical documentation
 
-[xcore-pre-release.20230630.pdf](https://github.com/VDVde/OJP/files/12213853/xcore-pre-release.20230630.pdf)
+[xcore-pre-release.20230821.pdf](https://github.com/VDVde/OJP/files/12395041/xcore-pre-release.20230821.pdf)
 
 
 # Where to find the generated HTML tables
